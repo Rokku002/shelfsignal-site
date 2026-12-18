@@ -1,0 +1,31 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Staffing calculator · ShelfSignal</title><meta name="description" content="How many riders at your busiest hour? Change the inputs and watch the number go to review again."><meta name="theme-color" content="#141113">
+<meta property="og:title" content="Staffing calculator · ShelfSignal"><meta property="og:description" content="How many riders at your busiest hour? Change the inputs and watch the number go to review again."><meta property="og:image" content="https://shelfsignal-pearl.vercel.app/img/og.png">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500&family=Hanken+Grotesk:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="/site.css"></head><body>
+<a class="skip" href="#main">Skip to content</a>
+<header><div class="wrap nav">
+<a class="logo" href="/" aria-label="ShelfSignal home"><svg class="mk" width="40" height="40" viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="60" r="46" fill="#A3212B"/><g transform="rotate(-12 60 60)"><path class="sm" d="M78 26 C 44 18, 31 46, 60 59 C 87 71, 79 102, 42 94" pathLength="1" fill="none" stroke="#F2ECE2" stroke-width="12" stroke-linecap="round"/><path class="st" d="M78 26 C 44 18, 31 46, 60 59 C 87 71, 79 102, 42 94" fill="none" stroke="#A3212B" stroke-width="3" stroke-dasharray="3 5"/></g></svg><span class="wm">ShelfSignal</span></a>
+<nav aria-label="Main"><ul><li><a href="/how-it-works">How it works</a></li><li><a href="/calculator" aria-current=page>Staffing calculator</a></li><li><a href="/about">About</a></li><li><a href="/pilot">Pilot</a></li></ul></nav>
+<a class="btn btn-ball" href="https://quickmart-signal.streamlit.app/" target="_blank" rel="noopener">Try the live brief</a>
+<details class="menu"><summary aria-label="Open menu"><svg width="26" height="18" aria-hidden="true"><rect width="26" height="3" rx="1.5" fill="#F2ECE2"/><rect y="7.5" width="26" height="3" rx="1.5" fill="#F2ECE2"/><rect y="15" width="26" height="3" rx="1.5" fill="#F2ECE2"/></svg></summary>
+<div class="panel"><a href="/">Home</a><a href="/how-it-works">How it works</a><a href="/calculator">Staffing calculator</a><a href="/about">About</a><a href="/pilot">Pilot</a><a class="btn btn-ball" href="https://quickmart-signal.streamlit.app/" target="_blank" rel="noopener">Try the live brief</a></div></details>
+</div></header>
+<main id="main">
+<section class="hero"><div class="wrap"><div class="head"><span class="lab">Staffing calculator</span><h1>How many riders at your busiest hour?</h1>
+<p class="lead">Too few riders at the peak hour is one of the most common reasons an order runs late. Change the inputs: the number goes to review again every time, and the working is printed on the card, the same way it is in every brief.</p></div>
+<div class="calc"><form id="calcForm" onsubmit="return false">
+<div><label for="orders">Orders per day</label><input id="orders" type="number" min="1" max="100000" value="800" inputmode="numeric"><div class="hint">Your dark store's average daily orders.</div></div>
+<div><label for="share">Share of orders in the busiest hour (%)</label><input id="share" type="number" min="0.5" max="40" step="0.01" value="8.58" inputmode="decimal"><div class="hint">8.58% is the 10 a.m. share in the public Instacart order sample.</div></div>
+<div><label for="rate">Orders one rider delivers per hour</label><input id="rate" type="number" min="0.5" max="20" step="0.5" value="3" inputmode="decimal"><div class="hint">Use your own rate; 3 is a typical 10-minute-delivery assumption.</div></div>
+<div><label for="prate">Orders one picker packs per hour</label><input id="prate" type="number" min="1" max="60" step="1" value="12" inputmode="numeric"></div>
+</form>
+<div><div class="rc" id="calcCard" data-review><div class="bar"><i></i><span class="bt">UNDER REVIEW · CHECKING THE REPLAY</span><span class="fr">FRAME 1/3</span></div><div class="scan"></div>
+<div class="in"><div class="top"><span>REVIEW · RIDERS NEEDED AT 10:00</span><span>MON 07:00</span></div><div class="num"><span id="riders">23</span><small>riders</small></div><p class="pickers" id="pk"></p>
+<div class="chk"><div><b>✓</b> <span id="wSource">Source · Instacart, 8.58% of orders</span></div><div><b>✓</b> <span id="wMath">Math · 800 × 8.58% ÷ 3 per rider</span></div><div><b>✓</b> <span id="wAssume">Assumptions · 3 deliveries per rider per hour</span></div></div><span class="pill" id="verdict">Decision stands</span></div></div><p class="cap">Try a share above 40%: the review stops, the card says which input to check, and it gives no decision instead of guessing.</p></div></div></div></section></main>
+<footer><div class="wrap"><a class="logo" href="/" style="margin:0"><svg class="mk" width="32" height="32" viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="60" r="46" fill="#A3212B"/><g transform="rotate(-12 60 60)"><path class="sm" d="M78 26 C 44 18, 31 46, 60 59 C 87 71, 79 102, 42 94" pathLength="1" fill="none" stroke="#F2ECE2" stroke-width="12" stroke-linecap="round"/><path class="st" d="M78 26 C 44 18, 31 46, 60 59 C 87 71, 79 102, 42 94" fill="none" stroke="#A3212B" stroke-width="3" stroke-dasharray="3 5"/></g></svg><span class="wm" style="font-size:21px">ShelfSignal</span></a>
+<small>Every late order goes to review. · <a href="https://rohitkumarpemara.substack.com" target="_blank" rel="noopener">ShelfSignal Notes</a> · <a href="https://www.linkedin.com/in/rohit-kumar-pemara/" target="_blank" rel="noopener">LinkedIn</a> · © 2026 Rohit Kumar Pemara, Boston</small></div></footer>
+<div class="sticky"><a class="btn btn-ball" href="https://quickmart-signal.streamlit.app/" target="_blank" rel="noopener">Try the live brief →</a></div>
+<script src="/site.js" defer></script></body></html>

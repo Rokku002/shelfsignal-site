@@ -1,0 +1,39 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>How it works · ShelfSignal</title><meta name="description" content="Gather, review, decide: the five checks every number passes before it reaches the brief."><meta name="theme-color" content="#141113">
+<meta property="og:title" content="How it works · ShelfSignal"><meta property="og:description" content="Gather, review, decide: the five checks every number passes before it reaches the brief."><meta property="og:image" content="https://shelfsignal-pearl.vercel.app/img/og.png">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500&family=Hanken+Grotesk:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="/site.css"></head><body>
+<a class="skip" href="#main">Skip to content</a>
+<header><div class="wrap nav">
+<a class="logo" href="/" aria-label="ShelfSignal home"><svg class="mk" width="40" height="40" viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="60" r="46" fill="#A3212B"/><g transform="rotate(-12 60 60)"><path class="sm" d="M78 26 C 44 18, 31 46, 60 59 C 87 71, 79 102, 42 94" pathLength="1" fill="none" stroke="#F2ECE2" stroke-width="12" stroke-linecap="round"/><path class="st" d="M78 26 C 44 18, 31 46, 60 59 C 87 71, 79 102, 42 94" fill="none" stroke="#A3212B" stroke-width="3" stroke-dasharray="3 5"/></g></svg><span class="wm">ShelfSignal</span></a>
+<nav aria-label="Main"><ul><li><a href="/how-it-works" aria-current=page>How it works</a></li><li><a href="/calculator">Staffing calculator</a></li><li><a href="/about">About</a></li><li><a href="/pilot">Pilot</a></li></ul></nav>
+<a class="btn btn-ball" href="https://quickmart-signal.streamlit.app/" target="_blank" rel="noopener">Try the live brief</a>
+<details class="menu"><summary aria-label="Open menu"><svg width="26" height="18" aria-hidden="true"><rect width="26" height="3" rx="1.5" fill="#F2ECE2"/><rect y="7.5" width="26" height="3" rx="1.5" fill="#F2ECE2"/><rect y="15" width="26" height="3" rx="1.5" fill="#F2ECE2"/></svg></summary>
+<div class="panel"><a href="/">Home</a><a href="/how-it-works">How it works</a><a href="/calculator">Staffing calculator</a><a href="/about">About</a><a href="/pilot">Pilot</a><a class="btn btn-ball" href="https://quickmart-signal.streamlit.app/" target="_blank" rel="noopener">Try the live brief</a></div></details>
+</div></header>
+<main id="main">
+<section class="hero" style="padding-bottom:40px"><div class="wrap"><div class="head"><span class="lab">How it works</span><h1>Gather. Review. Decide.</h1>
+<p class="lead">The same three steps every week, with nothing hidden in between. The middle step is the one most tools skip.</p></div>
+<div class="stops" aria-hidden="true"><span><b>1</b></span><span><b>2</b></span><span><b>3</b></span></div>
+<div class="steps"><div class="step"><h3>We gather</h3><p>Grocery-delivery news, US price and jobs data and real ordering patterns are collected from named public sources every week.</p></div>
+<div class="step"><h3>We review</h3><p>Every record goes through the Source Health Gate, then each number goes to review: its source, its math and its assumptions. If a source is missing or a feed is broken, the brief stops and says why. It never finishes green on bad data.</p></div>
+<div class="step"><h3>You decide</h3><p>You get ranked actions and a staffing plan. Every number carries its source, its record ID and its arithmetic, so you can explain it.</p></div></div></div></section>
+<section style="padding-top:40px"><div class="wrap band-grid" style="align-items:start">
+<div><span class="lab">The review</span><h2>Five checks before a number is shown.</h2>
+<div class="checks">
+<div><b class="t">1</b><div><b>Every source present</b><br><span class="muted">News, prices and orders must all load. A missing source stops the run.</span></div></div>
+<div><b class="t">2</b><div><b>Every feed readable</b><br><span class="muted">An empty or broken feed is a failure, not a quiet zero.</span></div></div>
+<div><b class="t">3</b><div><b>No duplicates</b><br><span class="muted">The same story from two outlets counts once.</span></div></div>
+<div><b class="t">4</b><div><b>Nothing stale</b><br><span class="muted">Old records are flagged with their date, never passed off as this week.</span></div></div>
+<div><b class="t">5</b><div><b>Values that make sense</b><br><span class="muted">Out-of-range numbers are held back and flagged.</span></div></div></div></div>
+<div><span class="lab">When the brief stops</span><figure style="margin:0"><div class="shot"><div class="chrome"><i></i><i></i><i></i><span>quickmart-signal.streamlit.app</span></div><img src="/img/tool_stopped.jpg" alt="The live brief stopping because a source is missing"></div><figcaption class=cap>The real app refusing to build a brief when a source is missing: brief stopped, no decision, not "success".</figcaption></figure>
+<div style="margin-top:28px"><figure style="margin:0"><div class="shot"><div class="chrome"><i></i><i></i><i></i><span>quickmart-signal.streamlit.app</span></div><img src="/img/tool_brief.jpg" alt="The live brief after every check passes"></div><figcaption class=cap>When every check passes, the brief is built: review complete, decision stands.</figcaption></figure></div></div>
+</div></section>
+<section class="stitch-sec"><div class="wrap"><div class="stitch" aria-hidden="true"></div></div></section>
+<section class="cta" style="padding-top:96px"><div class="wrap"><div class="box2"><h2>See a review run on real data.</h2><div style="display:flex;gap:14px;flex-wrap:wrap"><a class="btn btn-ball" href="https://quickmart-signal.streamlit.app/" target="_blank" rel="noopener">Open the live brief →</a></div></div></div></section></main>
+<footer><div class="wrap"><a class="logo" href="/" style="margin:0"><svg class="mk" width="32" height="32" viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="60" r="46" fill="#A3212B"/><g transform="rotate(-12 60 60)"><path class="sm" d="M78 26 C 44 18, 31 46, 60 59 C 87 71, 79 102, 42 94" pathLength="1" fill="none" stroke="#F2ECE2" stroke-width="12" stroke-linecap="round"/><path class="st" d="M78 26 C 44 18, 31 46, 60 59 C 87 71, 79 102, 42 94" fill="none" stroke="#A3212B" stroke-width="3" stroke-dasharray="3 5"/></g></svg><span class="wm" style="font-size:21px">ShelfSignal</span></a>
+<small>Every late order goes to review. · <a href="https://rohitkumarpemara.substack.com" target="_blank" rel="noopener">ShelfSignal Notes</a> · <a href="https://www.linkedin.com/in/rohit-kumar-pemara/" target="_blank" rel="noopener">LinkedIn</a> · © 2026 Rohit Kumar Pemara, Boston</small></div></footer>
+<div class="sticky"><a class="btn btn-ball" href="https://quickmart-signal.streamlit.app/" target="_blank" rel="noopener">Try the live brief →</a></div>
+<script src="/site.js" defer></script></body></html>
